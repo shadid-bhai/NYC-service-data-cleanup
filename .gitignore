@@ -1,0 +1,25 @@
+# Large datasets and serialized outputs
+*.csv
+*.pkl
+*.parquet
+*.feather
+data/
+
+# Jupyter Notebook checkpoints & runtime artifacts
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments / Conda
+.venv/
+venv/
+env/
+.conda/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
