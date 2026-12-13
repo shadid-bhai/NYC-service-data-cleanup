@@ -1,8 +1,10 @@
-# Large datasets and serialized outputs
+# Large datasets and serialized outputs (~300 MB+ CSVs / pickles)
 *.csv
 *.pkl
 *.parquet
 *.feather
+*.h5
+*.hdf5
 data/
 
 # Jupyter Notebook checkpoints & runtime artifacts
